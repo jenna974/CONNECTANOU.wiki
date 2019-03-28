@@ -1,0 +1,29 @@
+Welcome to the CONNECTANOU wiki!
+N°	Titre	user story	user	priorité	Sprint	pages
+1	Accueil	En tant que visiteur, je peux voir des infos sur le concept, des pubs, des news, des indicateurs du site (nb de projets, nb d'étudiants, nb de projets realisés,....)	visiteurs	Vital	1	page d'accueil
+2	Inscription etudiant	"En tant qu'etudiant, je peux m'inscrire sur le site 
+afin d'avoir un compte etudiant "	etudiant	Vital	1	inscription
+3	inscription entrepreneur	En tant qu'entrepreneur, je peux m'inscrire moi et ma societé afin de pouvoir deposer un projet	TPE	Vital	1	inscription
+4	connexion etudiant	En tant qu'etudiant, je peux me connecter a mon compte etudiant afin de pouvoir negocier un projet	etudiant	Vital	1	connexion
+5	connexion entrepreneur	En tant qu'entrepreneur, je peux me connecter a mon compte organisation	TPE	Vital	1	connexion
+6	Rechercher projets	En tant que visiteur, je peux lister les projets deposés sur le site grace à une fonction de recherche, affichage des 10 derniers projets déposés - 10 par pages ?	Visiteur	Vital	1	
+7	Consulter un projet	En tant que visiteur, je peux afficher un projet afin de pouvoir le detail sans pouvoir entrer en contact avec l'entreprise ni voir les DCP juste le nom de l'entreprise	Visiteur	Vital	1	
+8	Deposer projet	En tant qu'entrepreneur, je peux deposer une offre de projets sur la plateforme afin de pouvoir etre contacter par des etudiants	TPE	Vital	1	
+9	Contacter une TPE	En tant qu'etudiant ou formateur, je peux contacter une entreprise qui a proposé un projet afin de pouvoir travailler pour elle	Etudiant	Vital	1	
+10	Negocier un projet	En tant qu'étudiant je peux negocier les termes /contraintes du projet afin de modifier la date butoire, demander plus d'infos sur le besoin	Etudiant	Confort	2	
+11	Mettre en favoris	En tant qu'etudiant ou prof j'aimerais pouvoir mettre dans une liste mes projets preferés avant meme de les avoir contacter	etudiant	Luxe	2	
+12	Moderer les projets	En tant qu'admin je peux refuser des projets proposés par des TPE si ceux ne sont pas complet, ou de demander de les completer/modifier	admin	Essentiel	1	
+13	Responsive	En tant que visiteur, je veux voir le site s'afficher correctement et s'adapte aux differents ecrans afin que celui-ci soit lisible sur chaque outil	visiteur	Essentiel	1	
+14	Contact	En tant que visiteur, je peux contacter l'association grace a un formulaire afin de lui demander des infos	visiteur	Essentiel	1	contact
+15	mentions legales	En tant que visiteur, je peux voir les informations legales de l'organisme respectant la RGPD	visiteur	Essentiel	1	
+16	consulter candidats	En tant qu'entrepreneur je peux consulter ceux qui ont postulé pour mes offres, entamer une negociation ou valider une candidature	TPE	Luxe	3	
+17	gerer projets	en tant qu'entrepreneur , je dois pouvoir gerer mes projets que j'ai deposé, les modifier , les supprimer ou les marqué comme terminés	TPE	Confort	2	
+18	gerer candidatures	En tant qu'étudiant je peux savoir ou j'ai candidater via une liste et voir l'état de ces differentes candidatures et negociations	etudiant	Confort	2	
+19	profil 	En tant qu'utilisateur inscrit je dois pouvoir voir mon profil, le modifier, ou le supprimer	Utilisateur	Confort	2	
+20	Rechercher etudiants	En tant qu'entrepreneur, je peux rechercher les etudiants pour leur proposer mon projet	TPE	Confort	3	
+21	moderer utilisateurs	En tant qu'admin je peux bannir un etudiant ou une entreprise du site	admin	Confort	3	
+22	competences	En tant qu'étudiant ou formateur, je peux ajouter des compétences a mon profil	etudiant	Luxe	3	
+23	alertes etudiants	En tant qu'étudiant, je veux etre tenu au courant des qu'un projet correspond a mes criteres de recherche 	etudiant	Confort	3	
+24	modeles doc	En tant qu'entrepreneur je peux acceder a des modeles de cahier des charges ou autre document utile pour mon projet	entrepreneur	Luxe	4	
+25	articles	en tant qu'étudiant, je peux acceder a des conseils sur la redaction de CV, lettre de motivation, entretiens d'embauches ou meme des articles techniques(realisation de siteweb, referencement,...)	etudiant	Basse	4	
+26	referencement naturel	En tant que visiteur je veux que connectanou soit bien référencé afin que je trouve quelqu'un rapidement pour repondre a mon besoin	visiteur	Essentiel	2	
