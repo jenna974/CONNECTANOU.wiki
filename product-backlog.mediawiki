@@ -1,4 +1,3 @@
-Welcome to the CONNECTANOU wiki!
 N°	Titre	user story	user	priorité	Sprint	pages
 1	Accueil	En tant que visiteur, je peux voir des infos sur le concept, des pubs, des news, des indicateurs du site (nb de projets, nb d'étudiants, nb de projets realisés,....)	visiteurs	Vital	1	page d'accueil
 2	Inscription etudiant	"En tant qu'etudiant, je peux m'inscrire sur le site 
